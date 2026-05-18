@@ -19,7 +19,7 @@ function Signup() {
         try {
 
             await axios.post(
-                "http://localhost:5000/api/auth/signup",
+                "https://mern-ese-praactice.onrender.com/api/auth/signup",
                 {
                     name,
                     email,

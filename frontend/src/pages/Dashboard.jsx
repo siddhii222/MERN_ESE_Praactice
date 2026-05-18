@@ -24,7 +24,7 @@ function Dashboard() {
         try {
 
             const res = await axios.get(
-                "http://localhost:5000/api/employees",
+                "https://mern-ese-praactice.onrender.com/api/employees",
                 {
                     headers: {
                         Authorization: token
@@ -45,7 +45,7 @@ function Dashboard() {
         try {
 
             await axios.delete(
-                `http://localhost:5000/api/employees/${id}`,
+                `https://mern-ese-praactice.onrender.com/api/employees/${id}`,
                 {
                     headers: {
                         Authorization: token
@@ -66,7 +66,7 @@ function Dashboard() {
         try {
 
             const res = await axios.get(
-                `http://localhost:5000/api/employees/search?department=${department}`,
+                `https://mern-ese-praactice.onrender.com/api/employees/search?department=${department}`,
                 {
                     headers: {
                         Authorization: token
