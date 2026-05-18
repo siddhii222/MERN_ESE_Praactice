@@ -1,0 +1,109 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.form{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    width:350px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.form h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.form input,
+textarea{
+    padding:12px;
+    border:1px solid gray;
+    border-radius:6px;
+    font-size:15px;
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    background:black;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:15px;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#333;
+}
+
+.dashboard{
+    padding:25px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.dashboard h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0px 0px 5px rgba(0,0,0,0.2);
+}
+
+.card h3{
+    margin-top:0;
+}
+
+.chatbox{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 5px rgba(0,0,0,0.2);
+}
+
+.chatbox h2{
+    margin-top:0;
+}
+
+.chatbox textarea{
+    width:100%;
+    margin-top:10px;
+}
+
+.searchBox{
+    margin:20px 0;
+    display:flex;
+    gap:10px;
+}
+
+.searchBox input{
+    flex:1;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid gray;
+}
+
+p{
+    line-height:1.5;
+}
